@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoEvents.Dominio", "GoEvents.Dominio\GoEvents.Dominio.csproj", "{35B63A47-3FC8-4E0F-AFF6-0B77B8B31FE1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoEvents.Repositorio", "GoEvents.Repositorio\GoEvents.Repositorio.csproj", "{458E2649-E29B-4CD0-9C0E-BDC0673FCEE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoEvents.Servico", "GoEvents.Servico\GoEvents.Servico.csproj", "{30F0723E-0BE6-4694-9064-59D532A93717}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GoEvents.WebAPI", "GoEvents.WebAPI\GoEvents.WebAPI.csproj", "{D6781E4F-3377-4908-BA8C-D1DB6185DE82}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{35B63A47-3FC8-4E0F-AFF6-0B77B8B31FE1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B63A47-3FC8-4E0F-AFF6-0B77B8B31FE1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B63A47-3FC8-4E0F-AFF6-0B77B8B31FE1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B63A47-3FC8-4E0F-AFF6-0B77B8B31FE1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{458E2649-E29B-4CD0-9C0E-BDC0673FCEE7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{458E2649-E29B-4CD0-9C0E-BDC0673FCEE7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{458E2649-E29B-4CD0-9C0E-BDC0673FCEE7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{458E2649-E29B-4CD0-9C0E-BDC0673FCEE7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30F0723E-0BE6-4694-9064-59D532A93717}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30F0723E-0BE6-4694-9064-59D532A93717}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30F0723E-0BE6-4694-9064-59D532A93717}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30F0723E-0BE6-4694-9064-59D532A93717}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6781E4F-3377-4908-BA8C-D1DB6185DE82}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6781E4F-3377-4908-BA8C-D1DB6185DE82}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6781E4F-3377-4908-BA8C-D1DB6185DE82}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6781E4F-3377-4908-BA8C-D1DB6185DE82}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

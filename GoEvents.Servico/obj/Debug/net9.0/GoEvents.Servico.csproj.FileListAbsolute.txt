@@ -1,0 +1,17 @@
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Servico.deps.json
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Servico.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Servico.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Dominio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Repositorio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Dominio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/bin/Debug/net9.0/GoEvents.Repositorio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.csproj.AssemblyReference.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.GeneratedMSBuildEditorConfig.editorconfig
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.AssemblyInfoInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.AssemblyInfo.cs
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.csproj.CoreCompileInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.F7C54C5B.Up2Date
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/refint/GoEvents.Servico.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/GoEvents.Servico.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Servico/obj/Debug/net9.0/ref/GoEvents.Servico.dll

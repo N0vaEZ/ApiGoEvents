@@ -1,0 +1,11 @@
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/bin/Debug/net9.0/GoEvents.Dominio.deps.json
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/bin/Debug/net9.0/GoEvents.Dominio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/bin/Debug/net9.0/GoEvents.Dominio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.AssemblyInfoInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.AssemblyInfo.cs
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.csproj.CoreCompileInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/refint/GoEvents.Dominio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/GoEvents.Dominio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Dominio/obj/Debug/net9.0/ref/GoEvents.Dominio.dll

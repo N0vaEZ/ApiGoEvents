@@ -1,0 +1,15 @@
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/bin/Debug/net9.0/GoEvents.Repositorio.deps.json
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/bin/Debug/net9.0/GoEvents.Repositorio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/bin/Debug/net9.0/GoEvents.Repositorio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/bin/Debug/net9.0/GoEvents.Dominio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/bin/Debug/net9.0/GoEvents.Dominio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.csproj.AssemblyReference.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.GeneratedMSBuildEditorConfig.editorconfig
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.AssemblyInfoInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.AssemblyInfo.cs
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.csproj.CoreCompileInputs.cache
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.08432DE4.Up2Date
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/refint/GoEvents.Repositorio.dll
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/GoEvents.Repositorio.pdb
+/home/novaes/RiderProjects/GoEventsSolution/GoEvents.Repositorio/obj/Debug/net9.0/ref/GoEvents.Repositorio.dll

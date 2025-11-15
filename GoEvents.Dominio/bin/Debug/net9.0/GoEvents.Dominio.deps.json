@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "GoEvents.Dominio/1.0.0": {
+        "runtime": {
+          "GoEvents.Dominio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "GoEvents.Dominio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
